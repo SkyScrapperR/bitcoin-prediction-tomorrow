@@ -1,14 +1,18 @@
+[![make.fun · u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe](https://make.fun/badge/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe.svg)](https://make.fun/bounty/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe?utm_source=github&utm_medium=readme&utm_campaign=u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe)
+[![rank](https://make.fun/badge/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe/SkyScrapperR/bitcoin-prediction-tomorrow/rank.svg)](https://make.fun/bounty/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe)
+[![reward](https://make.fun/badge/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe/SkyScrapperR/bitcoin-prediction-tomorrow/reward.svg)](https://make.fun/bounty/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe?utm_source=github&utm_medium=readme&utm_campaign=u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe)
+
 # Bitcoin Prediction Price Tomorrow
 
-Entry for the make.fun bounty "Bitcoin Prediction Price Tomorrow"
+Entry for the [make.fun bounty "Bitcoin Prediction Price Tomorrow"](https://make.fun/bounty/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe)
 (`u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe`).
 
 `main.py` (stdlib only, deterministic, no network) writes one short
 Bitcoin price forecast to `$MAKEFUN_OUTPUT_DIR/entry.txt`
 (fallback `/output/entry.txt`): a specific price for the close of
-December 6 — the day after entries close (December 5) — plus the
-reasoning behind it, in 278 characters, inside the 1–280 gate.
+Sunday, December 6 — the day after entries close (December 5) — plus
+the reasoning behind it, in 277 characters, inside the 1–280 gate.
 
-The call: Bitcoin closes December 6 at $56,400.
+The call: Bitcoin closes Sunday, Dec 6 at $53,400.
 
 Run: `python3 main.py`
