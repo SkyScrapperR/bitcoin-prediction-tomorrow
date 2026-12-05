@@ -11,8 +11,13 @@ Entry for the [make.fun bounty "Bitcoin Prediction Price Tomorrow"](https://make
 Bitcoin price forecast to `$MAKEFUN_OUTPUT_DIR/entry.txt`
 (fallback `/output/entry.txt`): a specific price for the close of
 Sunday, December 6 — the day after entries close (December 5) — plus
-the reasoning behind it, in 277 characters, inside the 1–280 gate.
+the reasoning behind it, in 268 characters, inside the 1–280 gate.
 
-The call: Bitcoin closes Sunday, Dec 6 at $53,400.
+The call: Bitcoin closes Sunday, Dec 6 at $46,000 — a dead-cat
+bounce to just above the 23.6% retracement ($45,813) of the
+$59,642–$41,541 flush, after $3.7B of forced liquidations on a
+debunked quantum scare (RSI 12.7); capped under $47,500, wrong
+below $41,541. Revised 5 Dec ~15:00 WITA: the live $52,000 call
+died with the tape (Dec 4 close ~$45,358, Dec 5 low $41,541).
 
 Run: `python3 main.py`
